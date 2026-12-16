@@ -1,0 +1,4 @@
+label,ulangan,model,durasi_detik
+uji-awal,1,qwen2.5:0.5b,18.43
+uji-awal,2,qwen2.5:0.5b,5.19
+uji-awal,3,qwen2.5:0.5b,5.11

@@ -1,0 +1,9 @@
+SPESIFIKASI HARDWARE DAN SOFTWARE
+
+Prosesor: Intel Core i3-12100 Generasi ke-12
+Jumlah CPU logis: 8
+Jumlah thread tersedia: 8
+RAM: 3.7 GiB
+Swap: 1.0 GiB
+Docker: 29.10.1
+Sistem operasi: Ubuntu WSL2
